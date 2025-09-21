@@ -1,0 +1,26 @@
+.letters {
+  font-size: 1.3rem;
+  padding: 10px;
+  border: none;
+  background-color: goldenrod;
+  cursor: pointer;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 35px;
+  width: 35px;
+}
+.letters:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.correct {
+  background-color: green;
+  height: 35px;
+  width: 35px;
+}
+
+.wrong {
+  background-color: red;
+}

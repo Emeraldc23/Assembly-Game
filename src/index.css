@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 1rem;
+  font-family: helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  max-width: 1300px;
+  width: 100%;
+  margin: 0 auto;
+  background: #000;
+  color: #fff;
+}
